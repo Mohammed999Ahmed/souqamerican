@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Eclipse / IDE
+.metadata/
+**/.metadata/
+
+# Logs
+*.log
+
+# Maven
+target/
+
+# Node
+node_modules/
+dist/
+
